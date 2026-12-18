@@ -180,7 +180,7 @@ h3{font:700 clamp(1.2rem,2.4vw,1.7rem)/1.2 var(--f-d);letter-spacing:-.01em}
 .trust{margin-top:1.8rem}
 .trust-l{font:500 .72rem var(--f-m);text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
 .trust ul{display:flex;gap:.6rem;list-style:none;padding:0;margin:.7rem 0 0}
-.trust li{width:66px;height:46px;background:#fff;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:6px}
+.trust li{flex:1 1 0;max-width:66px;min-width:0;height:46px;background:#fff;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;padding:6px}
 .trust img{max-width:100%;max-height:100%;object-fit:contain;width:auto;height:auto}
 .js .h-in{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s)}
 .is-ready .h-in{opacity:1;transform:none}
